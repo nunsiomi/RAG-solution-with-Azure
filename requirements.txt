@@ -1,0 +1,20 @@
+# Core dependencies
+streamlit>=1.36.0
+openai>=1.0.0
+python-dotenv>=1.0.0
+
+# For working with embeddings / RAG
+faiss-cpu>=1.7.4     # if you’re using FAISS for vector search
+tiktoken>=0.7.0      # tokenizer for OpenAI
+
+# Azure Cognitive Search
+azure-search-documents>=11.4.0
+azure-identity>=1.15.0
+
+# Useful extras
+pandas>=2.0.0
+numpy>=1.24.0
+requests>=2.31.0
+
+# Document ingestion (optional)
+PyPDF2>=3.0.0
